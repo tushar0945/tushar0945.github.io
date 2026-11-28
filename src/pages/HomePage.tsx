@@ -44,11 +44,8 @@ export function HomePage() {
 
             <div className="hero-modern__visual">
               <div className="hero-modern__portrait" aria-label="Tushar Patil portrait">
-                <img
-                  className="hero-modern__portrait-composite"
-                  src={portraitBackground}
-                  alt="Tushar Patil — Full-Stack Developer"
-                />
+                <img className="hero-modern__portrait-bg" src={portraitBackground} alt="" aria-hidden="true" />
+                <img className="hero-modern__portrait-person" src={profileImage} alt="Tushar Patil — Full-Stack Developer" />
               </div>
 
               <div className="hero-modern__card">
