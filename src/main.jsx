@@ -89,9 +89,16 @@ function App() {
               </div>
 
               <div className="hero-visual">
-                <div className="orange-shape" aria-hidden="true" />
-                <div className="photo-frame">
-                  <img src="https://github.com/tushar0945.png" alt="Tushar Patil" />
+                <div className="portrait-composition">
+                  <img
+                    className="portrait-bg"
+                    src="/images/file_000000003c088208bfa471d1ff080dae.png"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <div className="portrait-photo">
+                    <img src="https://github.com/tushar0945.png" alt="Tushar Patil" />
+                  </div>
                 </div>
                 <div className="hero-card">
                   <div className="hero-card-icon"><Code2 size={21} /></div>
