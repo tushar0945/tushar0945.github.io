@@ -218,8 +218,9 @@ img{max-width:100%;display:block}
 .hero-modern__tech-items b:last-child{color:#f36b21;border:1px solid #f3d8c7;border-radius:999px;padding:8px 11px}
 
 @media(max-width:600px){
-  .hero-modern{padding-top:76px}
+  .hero-modern{min-height:0;padding-top:76px}
   .hero-modern__inner{min-height:0}
+  .hero-modern__main{flex:none}
   .hero-modern__top{padding:18px 0 16px}
   .hero-modern__role{font-size:8px;letter-spacing:.16em}
   .hero-modern__role i{width:30px;height:3px;margin-right:10px}
@@ -267,7 +268,7 @@ img{max-width:100%;display:block}
   .hero-modern__primary svg,.hero-modern__secondary svg{width:15px;height:15px}
   .hero-modern__visual{
     min-height:0;
-    height:515px;
+    height:400px;
     margin:0;
     display:block;
     position:relative;
@@ -313,7 +314,7 @@ img{max-width:100%;display:block}
     grid-template-columns:auto 1fr;
     column-gap:14px;
     row-gap:10px;
-    padding:8px 0 22px;
+    padding:8px 0 14px;
     border-top:1px solid #dddcd7;
   }
   .hero-modern__tech>span{
@@ -345,10 +346,7 @@ img{max-width:100%;display:block}
     margin-left:8px;
     text-align:center;
   }
-  .hero-modern__bottom{
-    padding:13px 0;
-    font-size:6px;
-  }
+  .hero-modern__bottom{display:none;}
   .hero-modern__bottom span:nth-child(2){display:none}
 }
 @media(min-width:601px){
