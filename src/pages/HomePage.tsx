@@ -7,6 +7,7 @@ import { projects } from "../data/projects";
 import { experience } from "../data/experience";
 
 const profileImage = "/images/file_00000000da0c8211923da5029eaf63e6.png";
+const portraitBackground = "/images/file_000000003c088208bfa471d1ff080dae.png";
 
 export function HomePage() {
   return (
@@ -42,9 +43,11 @@ export function HomePage() {
             </div>
 
             <div className="hero-modern__visual">
-              <div className="hero-modern__shape" aria-hidden="true" />
-              <div className="hero-modern__photo">
-                <img src={profileImage} alt="Tushar Patil — Full-Stack Developer" />
+              <div className="hero-modern__portrait" aria-label="Tushar Patil portrait">
+                <img className="hero-modern__portrait-bg" src={portraitBackground} alt="" aria-hidden="true" />
+                <div className="hero-modern__portrait-photo">
+                  <img src={profileImage} alt="Tushar Patil — Full-Stack Developer" />
+                </div>
               </div>
 
               <div className="hero-modern__card">
