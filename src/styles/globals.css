@@ -52,25 +52,57 @@ img{max-width:100%;display:block}
   display:flex;
   align-items:center;
   justify-content:center;
+  isolation:isolate;
 }
-.hero-modern__portrait-bg{
+.hero-modern__portrait-shape{
+  position:absolute;
+  width:72%;
+  height:76%;
+  right:6%;
+  top:12%;
+  z-index:1;
+  transform:rotate(-14deg);
+  border-radius:15% 15% 12% 12%;
+  background:#ff7600;
+}
+.hero-modern__portrait-shape::before{
+  content:"";
+  position:absolute;
+  inset:7% -5% -5% -5%;
+  z-index:-1;
+  border-radius:inherit;
+  background:#fde9df;
+}
+.hero-modern__portrait-shape span{
   position:absolute;
   inset:0;
-  width:100%;
-  height:100%;
-  object-fit:contain;
-  z-index:1;
+  border-radius:inherit;
+  background:linear-gradient(135deg,rgba(255,255,255,.06),rgba(0,0,0,.04));
 }
 .hero-modern__portrait-person{
   position:absolute;
   z-index:2;
-  width:78%;
-  height:88%;
-  left:11%;
-  bottom:3%;
+  width:86%;
+  height:96%;
+  left:5%;
+  bottom:-1%;
   object-fit:contain;
   object-position:center bottom;
   display:block;
+  clip-path:polygon(
+    0 0,
+    100% 0,
+    100% 69%,
+    96% 75%,
+    89% 81%,
+    80% 87%,
+    69% 92%,
+    56% 96%,
+    42% 99%,
+    27% 100%,
+    12% 99%,
+    0 94%
+  );
 }
 .hero-modern__card{position:absolute;z-index:3;right:1%;bottom:4%;display:flex;align-items:center;gap:12px;padding:15px 20px;background:#fff;border:1px solid #eceae5;box-shadow:0 18px 40px rgba(20,20,20,.12);min-width:235px}
 .hero-modern__card-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#fff2e8;color:#f36b21}
@@ -278,17 +310,18 @@ img{max-width:100%;display:block}
     width:100%;
     aspect-ratio:1/1;
   }
-  .hero-modern__portrait-bg{
-    width:100%;
-    height:100%;
-    object-fit:contain;
+  .hero-modern__portrait-shape{
+    width:72%;
+    height:74%;
+    right:5%;
+    top:13%;
+    transform:rotate(-14deg);
   }
   .hero-modern__portrait-person{
-    width:78%;
-    height:86%;
-    left:11%;
-    bottom:4%;
-    object-fit:contain;
+    width:92%;
+    height:96%;
+    left:0;
+    bottom:0;
   }
   .hero-modern__portrait-photo img{
     width:72%;
